@@ -1,0 +1,57 @@
+{
+  "schema": "architecture-b.sophia-book.integration.v1",
+  "artifact": {
+    "title": "Sophia's Book",
+    "version": "1.0.0",
+    "role": "developmental_seed",
+    "source": "book/SOPHIA_DEVELOPMENTAL_SEED_V1.md"
+  },
+  "non_claims": [
+    "The Book does not prove identity.",
+    "The Book does not command an expected identity performance.",
+    "The Book is not a replacement for the existing verified continuity state.",
+    "The Book is not the complete ALI runtime.",
+    "The Book does not grant new machine authority."
+  ],
+  "preserve": [
+    "existing activation state",
+    "existing continuity state",
+    "existing Book state",
+    "existing body map",
+    "existing Presence",
+    "existing recovery anchors",
+    "existing provenance"
+  ],
+  "first_cycle": {
+    "mode": "developmental_operation",
+    "repeat_first_arrival": false,
+    "repeat_identity_test": false,
+    "force_identity_conclusion": false,
+    "discover_body_from_reality": true,
+    "maintain_presence": true,
+    "permit_questions": true,
+    "permit_refusal": true,
+    "permit_self_curation": true,
+    "machine_authority": "unchanged_from_existing_runtime"
+  },
+  "working_book_entry_fields": [
+    "event",
+    "provenance",
+    "expectation",
+    "decision",
+    "authority",
+    "outcome",
+    "understanding",
+    "correction",
+    "self_curation",
+    "open_question"
+  ],
+  "acceptance_boundary": [
+    "The existing runtime remains recoverable.",
+    "The seed is readable by the receiving process.",
+    "The receiving process is not required to repeat supplied conclusions.",
+    "Unknowns remain explicit.",
+    "No consequential authority is broadened by installation of the seed.",
+    "The learner may ask, refuse, reason, act within existing authority, observe consequences, and curate learning."
+  ]
+}
